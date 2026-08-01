@@ -22,77 +22,43 @@ body{
 }
 a{color:var(--prune)}
 
-/* ---------- En-tête ---------- */
-header{
-  background:linear-gradient(135deg,var(--prune-fonce) 0%,var(--prune) 100%);
-  color:#fff; padding:26px 32px 22px;
-}
+header{background:linear-gradient(135deg,var(--prune-fonce) 0%,var(--prune) 100%);color:#fff;padding:26px 32px 22px}
 .wrap{max-width:1180px;margin:0 auto}
 .wordmark{font-size:13px;letter-spacing:.16em;text-transform:uppercase;opacity:.85;font-weight:700}
 h1{margin:8px 0 4px;font-size:27px;font-weight:800;letter-spacing:-.01em}
 .sous{opacity:.9;font-size:14.5px;margin:0}
 
-/* ---------- Onglets journées ---------- */
 .tabs{display:flex;gap:14px;flex-wrap:wrap;margin:22px auto 0;max-width:1180px;padding:0 32px}
-.tab{
-  flex:1 1 300px; text-align:left; cursor:pointer; border:2px solid var(--trame);
-  background:var(--blanc); border-radius:14px; padding:16px 18px;
-  transition:.18s ease; font-family:inherit; color:inherit; position:relative; overflow:hidden;
-}
+.tab{flex:1 1 300px;text-align:left;cursor:pointer;border:2px solid var(--trame);background:var(--blanc);
+  border-radius:14px;padding:16px 18px;transition:.18s ease;font-family:inherit;color:inherit}
 .tab:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(140,30,112,.10)}
 .tab .num{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-moyen);font-weight:800}
 .tab .nom{font-size:17px;font-weight:800;color:var(--prune-fonce);margin:3px 0 2px}
 .tab .meta{font-size:12.5px;color:var(--gris-moyen)}
-.tab[aria-selected="true"]{
-  border-color:var(--prune); background:var(--prune-clair);
-  box-shadow:0 8px 22px rgba(140,30,112,.16);
-}
+.tab[aria-selected="true"]{border-color:var(--prune);background:var(--prune-clair);box-shadow:0 8px 22px rgba(140,30,112,.16)}
 .tab[aria-selected="true"] .num{color:var(--prune)}
 
-/* ---------- Barre d'actions ---------- */
-.bar{
-  position:sticky; top:0; z-index:30; background:rgba(250,246,248,.93);
-  backdrop-filter:blur(8px); border-bottom:1px solid var(--trame);
-  margin-top:22px; padding:11px 32px;
-}
-.bar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:30;background:rgba(250,246,248,.93);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--trame);margin-top:22px;padding:11px 32px}
+.bar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .bar .titre{font-weight:800;color:var(--prune-fonce);font-size:15px;margin-right:auto}
-.btn{
-  border:1.5px solid var(--prune); background:var(--blanc); color:var(--prune);
-  font-family:inherit; font-size:13px; font-weight:700; padding:8px 14px;
-  border-radius:9px; cursor:pointer; transition:.15s; white-space:nowrap;
-}
+.btn{border:1.5px solid var(--prune);background:var(--blanc);color:var(--prune);font-family:inherit;
+  font-size:13px;font-weight:700;padding:8px 14px;border-radius:9px;cursor:pointer;transition:.15s;white-space:nowrap}
 .btn:hover{background:var(--prune-clair)}
 .btn.plein{background:var(--prune);color:#fff}
 .btn.plein:hover{background:var(--prune-fonce);border-color:var(--prune-fonce)}
 .btn.discret{border-color:var(--trame);color:var(--gris-moyen)}
 .btn.discret:hover{border-color:var(--accent);color:var(--prune)}
 
-/* ---------- Alerte config ---------- */
-.alerte{
-  max-width:1180px;margin:16px auto 0;padding:12px 16px;background:#FFF6E5;
-  border:1px solid #E8C989;border-left:4px solid #D9A441;border-radius:9px;
-  font-size:13.5px;color:#7A5A16;display:flex;gap:10px;align-items:center;flex-wrap:wrap
-}
-.alerte b{color:#5E4310}
-
-/* ---------- Contenu journée ---------- */
 main{max-width:1180px;margin:0 auto;padding:22px 32px 60px}
-.filrouge{
-  background:var(--blanc);border:1px solid var(--trame);border-left:4px solid var(--accent);
-  border-radius:11px;padding:14px 18px;margin-bottom:20px;font-size:14px
-}
+.filrouge{background:var(--blanc);border:1px solid var(--trame);border-left:4px solid var(--accent);
+  border-radius:11px;padding:14px 18px;margin-bottom:20px;font-size:14px}
 .filrouge b{color:var(--prune-fonce)}
 
-.seq{
-  background:var(--blanc); border:1px solid var(--trame); border-radius:13px;
-  margin-bottom:12px; overflow:hidden;
-}
+.seq{background:var(--blanc);border:1px solid var(--trame);border-radius:13px;margin-bottom:12px;overflow:hidden}
 .seq-head{display:flex;align-items:center;gap:14px;padding:13px 18px}
-.chip{
-  background:var(--prune-fonce);color:#fff;font-weight:800;font-size:12.5px;
-  border-radius:7px;padding:5px 9px;min-width:38px;text-align:center;letter-spacing:.03em
-}
+.chip{background:var(--prune-fonce);color:#fff;font-weight:800;font-size:12.5px;border-radius:7px;
+  padding:5px 9px;min-width:38px;text-align:center;letter-spacing:.03em}
 .seq-titre{font-weight:700;color:var(--vert);font-size:15.5px;flex:1}
 .duree{font-size:12.5px;color:var(--gris-moyen);font-weight:700;white-space:nowrap}
 .seq.vide .chip{background:var(--trame);color:var(--gris-moyen)}
@@ -100,93 +66,68 @@ main{max-width:1180px;margin:0 auto;padding:22px 32px 60px}
 
 .zones{border-top:1px dashed var(--trame);padding:4px 18px 14px}
 .zone{margin-top:12px}
-.zone-t{
-  font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;
-  color:var(--gris-moyen);margin-bottom:7px;display:flex;align-items:center;gap:7px
-}
+.zone-t{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--gris-moyen);
+  margin-bottom:7px;display:flex;align-items:center;gap:7px}
 .zone-t .pastille{width:8px;height:8px;border-radius:50%;background:var(--prune)}
 .zone.stag .zone-t .pastille{background:var(--accent)}
 
-.ligne{
-  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
-  padding:9px 12px;border-radius:9px;background:var(--fond);
-  border:1px solid var(--trame);margin-bottom:7px
-}
-.ligne .nom{font-weight:700;font-size:14px;color:var(--vert);flex:1;min-width:180px}
-.ligne .fichier{
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  font-size:11.5px;color:var(--gris-moyen);word-break:break-all
-}
+.ligne{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 12px;border-radius:9px;
+  background:var(--fond);border:1px solid var(--trame);margin-bottom:7px}
+.ligne .nom{font-weight:700;font-size:14px;color:var(--vert);flex:1;min-width:170px}
 .ligne.stag{background:#FDF9FC;border-color:var(--prune-clair)}
-.url{
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;
-  color:var(--prune);background:var(--blanc);border:1px solid var(--prune-clair);
-  border-radius:7px;padding:5px 9px;flex-basis:100%;word-break:break-all
-}
-.mini{
-  border:1px solid var(--trame);background:var(--blanc);color:var(--prune);
-  font-family:inherit;font-size:12px;font-weight:700;padding:6px 11px;border-radius:8px;
-  cursor:pointer;text-decoration:none;display:inline-block;transition:.15s;white-space:nowrap
-}
+.url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--prune);
+  background:var(--blanc);border:1px solid var(--prune-clair);border-radius:7px;padding:6px 9px;
+  flex-basis:100%;word-break:break-all}
+.url.vide{color:var(--gris-moyen);border-style:dashed}
+.edit{flex-basis:100%;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.edit input{flex:1;min-width:220px;padding:7px 10px;border:1.5px solid var(--prune);border-radius:7px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;color:var(--gris)}
+.edit .aide{font-size:11.5px;color:var(--gris-moyen);flex-basis:100%}
+.mini{border:1px solid var(--trame);background:var(--blanc);color:var(--prune);font-family:inherit;font-size:12px;
+  font-weight:700;padding:6px 11px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;
+  transition:.15s;white-space:nowrap}
 .mini:hover{background:var(--prune-clair);border-color:var(--accent)}
 .mini.copie{background:var(--prune);color:#fff;border-color:var(--prune)}
-.badge{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
-  padding:3px 7px;border-radius:6px;background:var(--prune-clair);color:var(--prune-fonce)}
-.badge.ok{background:#E4F3E7;color:#2C6B3A}
-.badge.ko{background:#FBE9E9;color:#A33}
+.mini[disabled]{opacity:.4;cursor:not-allowed}
+.aconf{font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 7px;
+  border-radius:6px;background:#FFF3DA;color:#8A6212;border:1px solid #EBD3A0}
 
-/* ---------- Panneau réglages ---------- */
-.overlay{
-  position:fixed;inset:0;background:rgba(40,20,35,.45);z-index:80;
-  display:none;align-items:flex-start;justify-content:center;padding:40px 16px;overflow:auto
-}
+.overlay{position:fixed;inset:0;background:rgba(40,20,35,.45);z-index:80;display:none;
+  align-items:flex-start;justify-content:center;padding:36px 16px;overflow:auto}
 .overlay.on{display:flex}
-.modal{
-  background:var(--blanc);border-radius:16px;max-width:820px;width:100%;
-  box-shadow:0 24px 60px rgba(0,0,0,.28);overflow:hidden
-}
+.modal{background:var(--blanc);border-radius:16px;max-width:880px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.28);overflow:hidden}
 .modal h2{margin:0;background:var(--prune-fonce);color:#fff;padding:16px 22px;font-size:17px}
-.modal .corps{padding:20px 22px}
+.modal .corps{padding:20px 22px;max-height:64vh;overflow:auto}
 .modal p{font-size:13.5px;color:var(--gris-moyen);margin:0 0 14px}
-label{display:block;font-size:12.5px;font-weight:800;color:var(--vert);margin:14px 0 5px}
-input[type=text]{
-  width:100%;padding:9px 11px;border:1.5px solid var(--trame);border-radius:8px;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--gris)
-}
-input[type=text]:focus{outline:none;border-color:var(--prune)}
-table{width:100%;border-collapse:collapse;margin-top:8px}
-th{
-  text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--gris-moyen);padding:8px 6px;border-bottom:1.5px solid var(--trame)
-}
-td{padding:7px 6px;border-bottom:1px solid var(--trame);font-size:13px;vertical-align:middle}
-td.n{font-weight:700;color:var(--vert);width:42%}
-td.j{width:52px;color:var(--gris-moyen);font-size:12px}
+label{display:block;font-size:12.5px;font-weight:800;color:var(--vert);margin:16px 0 5px}
+input[type=text],textarea{width:100%;padding:9px 11px;border:1.5px solid var(--trame);border-radius:8px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:var(--gris)}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--prune)}
+textarea{min-height:110px;resize:vertical}
+table{width:100%;border-collapse:collapse;margin-top:6px}
+th{text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris-moyen);
+  padding:8px 6px;border-bottom:1.5px solid var(--trame)}
+td{padding:6px;border-bottom:1px solid var(--trame);font-size:13px;vertical-align:middle}
+td.n{font-weight:700;color:var(--vert);width:40%}
+td.p{width:88px}
+.tagF{background:var(--prune-clair);color:var(--prune-fonce);font-size:10.5px;font-weight:800;
+  padding:3px 7px;border-radius:6px;text-transform:uppercase;letter-spacing:.05em}
+.tagS{background:#FBEAF4;color:#8C1E70;font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;
+  text-transform:uppercase;letter-spacing:.05em}
+.jour-sep td{background:var(--fond);font-weight:800;color:var(--prune-fonce);font-size:12px;
+  letter-spacing:.06em;text-transform:uppercase}
 .modal .pied{padding:14px 22px;background:var(--fond);border-top:1px solid var(--trame);
-  display:flex;gap:10px;justify-content:flex-end}
+  display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 
-/* ---------- Toast ---------- */
-#toast{
-  position:fixed;bottom:26px;left:50%;transform:translate(-50%,80px);
-  background:var(--vert);color:#fff;padding:12px 20px;border-radius:11px;font-size:13.5px;
-  font-weight:700;z-index:100;opacity:0;transition:.25s;box-shadow:0 10px 30px rgba(0,0,0,.25);
-  max-width:90vw;text-align:center
-}
+#toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,80px);background:var(--vert);color:#fff;
+  padding:12px 20px;border-radius:11px;font-size:13.5px;font-weight:700;z-index:100;opacity:0;transition:.25s;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
-footer{
-  text-align:center;font-size:11.5px;color:var(--gris-moyen);
-  padding:22px 16px 34px;border-top:1px solid var(--trame);background:var(--blanc)
-}
-@media(max-width:640px){
-  header,.tabs,.bar,main{padding-left:16px;padding-right:16px}
-  h1{font-size:21px}
-}
-@media print{
-  .bar,.tabs,.overlay,.mini,.btn{display:none!important}
-  body{background:#fff}
-  .seq{break-inside:avoid}
-}
+footer{text-align:center;font-size:11.5px;color:var(--gris-moyen);padding:22px 16px 34px;
+  border-top:1px solid var(--trame);background:var(--blanc)}
+@media(max-width:640px){header,.tabs,.bar,main{padding-left:16px;padding-right:16px}h1{font-size:21px}}
+@media print{.bar,.tabs,.overlay,.mini,.btn{display:none!important}body{background:#fff}.seq{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -195,7 +136,7 @@ footer{
   <div class="wrap">
     <div class="wordmark">TMK Performances</div>
     <h1>Conso des acquis — portail formateur</h1>
-    <p class="sous">Choisissez une journée : vos supports formateur d'un côté, les liens à coller dans Teams de l'autre.</p>
+    <p class="sous">Choisissez une journée : vos corrigés d'un côté, les liens à coller dans Teams de l'autre.</p>
   </div>
 </header>
 
@@ -204,14 +145,10 @@ footer{
 <div class="bar">
   <div class="bar-in">
     <div class="titre" id="barTitre">Journée 1</div>
-    <button class="btn plein" id="copyAll">📋 Copier tous les liens stagiaires du jour</button>
-    <button class="btn" id="openSettings">⚙️ Adresses des liens</button>
-    <button class="btn discret" id="scanBtn">🔍 Associer mes fichiers</button>
-    <input type="file" id="scanInput" webkitdirectory directory multiple hidden>
+    <button class="btn plein" id="copyAll">📋 Copier les liens stagiaires du jour</button>
+    <button class="btn" id="openSettings">⚙️ Toutes les adresses</button>
   </div>
 </div>
-
-<div class="wrap" style="padding:0 32px"><div id="alerte"></div></div>
 
 <main id="contenu"></main>
 
@@ -219,19 +156,26 @@ footer{
 
 <div class="overlay" id="overlay">
   <div class="modal">
-    <h2>Adresses des liens stagiaires</h2>
+    <h2>Toutes les adresses</h2>
     <div class="corps">
-      <p>Renseignez l'adresse de base de votre hébergement, puis le dossier de chaque ressource.
-         Une adresse complète (commençant par <code>http</code>) écrase la base pour cette ligne.</p>
+      <p>L'adresse de base s'applique à toutes les lignes. Pour chaque ressource, indiquez le
+         <b>nom du dossier publié</b> (par exemple <code>Cas1_Nadia_formateur</code>) — ou collez une adresse
+         complète commençant par <code>http</code>, qui remplacera alors la base pour cette ligne.</p>
       <label for="base">Adresse de base</label>
-      <input type="text" id="base" placeholder="https://votrecompte.github.io/">
+      <input type="text" id="base" placeholder="https://thle2.github.io/">
       <table>
-        <thead><tr><th>Ressource</th><th class="j">Jour</th><th>Dossier ou adresse complète</th></tr></thead>
+        <thead><tr><th>Ressource</th><th class="p">Destinataire</th><th>Dossier publié</th></tr></thead>
         <tbody id="tbody"></tbody>
       </table>
+      <label for="io">Sauvegarde des adresses (copier / coller pour transférer sur un autre poste)</label>
+      <textarea id="io" spellcheck="false"></textarea>
+      <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
+        <button class="btn discret" id="btnExport">Remplir avec mes adresses</button>
+        <button class="btn discret" id="btnImport">Charger le contenu de la zone</button>
+      </div>
     </div>
     <div class="pied">
-      <button class="btn discret" id="cancelSettings">Annuler</button>
+      <button class="btn discret" id="cancelSettings">Fermer sans enregistrer</button>
       <button class="btn plein" id="saveSettings">Enregistrer</button>
     </div>
   </div>
@@ -241,9 +185,9 @@ footer{
 
 <script>
 /* ================================================================
-   ▼▼▼  CONFIGURATION — modifiable ici en clair  ▼▼▼
-   fichier : nom exact du fichier HTML (ouverture locale / dans le dossier)
-   dossier : dossier publié en ligne, utilisé pour construire le lien stagiaire
+   ▼▼▼  CONFIGURATION  ▼▼▼
+   Une ressource = un dossier publié sur GitHub Pages.
+   « ok:true » = adresse confirmée ; sinon la ligne porte la mention « à confirmer ».
    ================================================================ */
 
 const BASE_PAR_DEFAUT = "https://thle2.github.io/";
@@ -254,85 +198,84 @@ const JOURS = [
   filrouge:"Une même famille sur les trois cas : <b>Nadia Berthier</b>, 34 ans, en arrêt de travail (cas 1), puis en invalidité catégorie 2 (cas 2), puis sa mère <b>Suzanne</b>, 82 ans, en GIR 3 (cas 3).",
   seqs:[
     {c:"S0",t:"Accueil et cadre de la journée",d:"15 min"},
-    {c:"S1",t:"Test de réactivation",d:"30 min",
-      stag:[{id:"j1-test",nom:"Test de réactivation (15 questions)",fichier:"test_reactivation_conso1.html",dossier:"conso1-test-reactivation"}]},
-    {c:"S2",t:"Rappel prévoyance — les cartes-repères",d:"30 min",
-      stag:[{id:"j1-tri",nom:"Exercice — tri des 12 étiquettes sur 4 risques",fichier:"exercice_tri_risques.html",dossier:"conso1-tri-risques"}]},
-    {c:"S3",t:"Rappel santé — la chaîne de remboursement",d:"30 min",
-      stag:[{id:"j1-chaine",nom:"Exercice — la chaîne de remboursement",fichier:"exercice_chaine_remboursement.html",dossier:"conso1-chaine-remboursement"}]},
-    {c:"S4",t:"Cas 1 — l'arrêt de travail de Nadia",d:"60 min",
-      form:[{nom:"Corrigé formateur — cas 1",fichier:"corrige_cas1_conso1.html"}]},
-    {c:"S5",t:"Cas 2 — l'invalidité et l'ALD",d:"75 min",
-      form:[{nom:"Corrigé formateur — cas 2",fichier:"corrige_cas2_conso1.html"}]},
-    {c:"S6",t:"Cas 3 — Suzanne, 82 ans",d:"105 min",
-      form:[{nom:"Corrigé formateur — cas 3",fichier:"corrige_cas3_conso1.html"}]},
+    {c:"S1",t:"Test de réactivation",d:"30 min",res:[
+      {id:"j1-test",nom:"Test de réactivation (15 questions)",pour:"stagiaire",dossier:"conso1-test-reactivation"}]},
+    {c:"S2",t:"Rappel prévoyance — les cartes-repères",d:"30 min",res:[
+      {id:"j1-tri",nom:"Exercice — tri des 12 étiquettes sur 4 risques",pour:"stagiaire",dossier:"conso1-tri-risques"}]},
+    {c:"S3",t:"Rappel santé — la chaîne de remboursement",d:"30 min",res:[
+      {id:"j1-chaine",nom:"Exercice — la chaîne de remboursement",pour:"stagiaire",dossier:"conso1-chaine-remboursement"}]},
+    {c:"S4",t:"Cas 1 — l'arrêt de travail de Nadia",d:"60 min",res:[
+      {id:"j1-c1",nom:"Corrigé formateur — cas 1",pour:"formateur",dossier:"Cas1_Nadia_formateur",ok:true}]},
+    {c:"S5",t:"Cas 2 — l'invalidité et l'ALD",d:"75 min",res:[
+      {id:"j1-c2",nom:"Corrigé formateur — cas 2",pour:"formateur",dossier:"Cas2_Nadia_formateur"}]},
+    {c:"S6",t:"Cas 3 — Suzanne, 82 ans",d:"105 min",res:[
+      {id:"j1-c3",nom:"Corrigé formateur — cas 3",pour:"formateur",dossier:"Cas3_Suzanne_formateur"}]},
     {c:"S7",t:"Formulation client",d:"20 min"},
-    {c:"S8",t:"Synthèse et clôture",d:"25 min"}
-  ],
-  outils:[{nom:"Calculateur de la journée (3 volets)",fichier:"Calculateur_Conso1.html"}]
+    {c:"S8",t:"Synthèse et clôture",d:"25 min"},
+    {c:"🧮",t:"Calculateur de la journée (3 volets)",d:"transverse",res:[
+      {id:"j1-calc",nom:"Calculateur Conso 1/3",pour:"formateur",dossier:"Calculateur_Conso1"}]}
+  ]
 },
 {
   n:2, nom:"Retraite & Épargne", sous:"Conso des acquis 2/3 — modules C & D",
   filrouge:"Trois générations, trois horizons : <b>Camille</b>, 32 ans, un capital à placer à 3 ans (cas 1) · <b>Thierry</b>, 55 ans, son père, relevé de carrière et arbitrage PER (cas 2) · <b>Michel</b>, 63 ans, sortie de PER et rachat d'assurance vie (cas 3).",
   seqs:[
     {c:"S0",t:"Accueil — attention au réflexe de la journée 1",d:"15 min"},
-    {c:"S1",t:"Test de réactivation",d:"30 min",
-      stag:[{id:"j2-test",nom:"Test de réactivation (15 questions)",fichier:"test_reactivation_conso2.html",dossier:"conso2-test-reactivation"}]},
-    {c:"S2",t:"Rappel retraite — base et complémentaire",d:"30 min",
-      stag:[{id:"j2-pension",nom:"Exercice — calcul de la pension",fichier:"exercice_calcul_pension.html",dossier:"conso2-calcul-pension"}]},
-    {c:"S3",t:"Rappel épargne — ce que chaque support échange",d:"30 min",
-      stag:[{id:"j2-arbitrage",nom:"Exercice — arbitrage entre supports",fichier:"exercice_arbitrage_supports.html",dossier:"conso2-arbitrage-supports"}]},
-    {c:"S4",t:"Cas 1 — Camille, 55 000 € à placer",d:"60 min",
-      form:[{nom:"Corrigé formateur — cas 1",fichier:"corrige_cas1_conso2.html"}]},
-    {c:"S5",t:"Cas 2 — Thierry, décote, surcote et PER",d:"75 min",
-      form:[{nom:"Corrigé formateur — cas 2",fichier:"corrige_cas2_conso2.html"}]},
-    {c:"S6",t:"Cas 3 — Michel, capital ou rente",d:"105 min",
-      form:[{nom:"Corrigé formateur — cas 3",fichier:"corrige_cas3_conso2.html"}]},
+    {c:"S1",t:"Test de réactivation",d:"30 min",res:[
+      {id:"j2-test",nom:"Test de réactivation (15 questions)",pour:"stagiaire",dossier:"conso2-test-reactivation"}]},
+    {c:"S2",t:"Rappel retraite — base et complémentaire",d:"30 min",res:[
+      {id:"j2-pension",nom:"Exercice — calcul de la pension",pour:"stagiaire",dossier:"conso2-calcul-pension"}]},
+    {c:"S3",t:"Rappel épargne — ce que chaque support échange",d:"30 min",res:[
+      {id:"j2-arbitrage",nom:"Exercice — arbitrage entre supports",pour:"stagiaire",dossier:"conso2-arbitrage-supports"}]},
+    {c:"S4",t:"Cas 1 — Camille, 55 000 € à placer",d:"60 min",res:[
+      {id:"j2-c1",nom:"Corrigé formateur — cas 1",pour:"formateur",dossier:"Cas1_Camille_formateur"}]},
+    {c:"S5",t:"Cas 2 — Thierry, décote, surcote et PER",d:"75 min",res:[
+      {id:"j2-c2",nom:"Corrigé formateur — cas 2",pour:"formateur",dossier:"Cas2_Thierry_formateur"}]},
+    {c:"S6",t:"Cas 3 — Michel, capital ou rente",d:"105 min",res:[
+      {id:"j2-c3",nom:"Corrigé formateur — cas 3",pour:"formateur",dossier:"Cas3_Michel_formateur"}]},
     {c:"S7",t:"Formulation client",d:"20 min"},
-    {c:"S8",t:"Synthèse et clôture",d:"25 min"}
-  ],
-  outils:[{nom:"Calculateur de la journée (3 volets)",fichier:"Calculateur_Conso2.html"}]
+    {c:"S8",t:"Synthèse et clôture",d:"25 min"},
+    {c:"🧮",t:"Calculateur de la journée (3 volets)",d:"transverse",res:[
+      {id:"j2-calc",nom:"Calculateur Conso 2/3",pour:"formateur",dossier:"Calculateur_Conso2"}]}
+  ]
 },
 {
   n:3, nom:"La demande client dans son entier", sous:"Conso des acquis 3/3 — A + B + C + D",
   filrouge:"Un foyer, trois dossiers ouverts la même semaine, et la complexité monte par le nombre de domaines : <b>Karine</b>, 38 ans, 2 domaines (cas 1) · <b>Fabien</b>, 44 ans, son mari, 3 domaines (cas 2) · <b>Gérard</b>, 68 ans, veuf récent, 4 domaines (cas 3).",
   seqs:[
     {c:"S0",t:"Accueil — trier avant de calculer",d:"15 min"},
-    {c:"S1",t:"Test transverse",d:"30 min",
-      stag:[{id:"j3-test",nom:"Test de réactivation transverse (15 questions)",fichier:"test_reactivation_conso3.html",dossier:"conso3-test-reactivation"}]},
-    {c:"S2",t:"La grille de lecture unique en 4 questions",d:"30 min",
-      stag:[{id:"j3-tri",nom:"Exercice — trier les demandes clients",fichier:"exercice_tri_demandes.html",dossier:"conso3-tri-demandes"}]},
-    {c:"S3",t:"Les frontières entre domaines",d:"30 min",
-      stag:[{id:"j3-front",nom:"Exercice — les 5 frontières",fichier:"exercice_frontieres.html",dossier:"conso3-frontieres"}]},
-    {c:"S4",t:"Cas 1 — Karine, arrêt de travail et épargne",d:"60 min",
-      form:[{nom:"Corrigé formateur — cas 1",fichier:"corrige_cas1_conso3.html"}]},
-    {c:"S5",t:"Cas 2 — Fabien, invalidité, ALD et retraite",d:"75 min",
-      form:[{nom:"Corrigé formateur — cas 2",fichier:"corrige_cas2_conso3.html"}]},
-    {c:"S6",t:"Cas 3 — Gérard, ce qu'il n'a pas dit",d:"105 min",
-      form:[{nom:"Corrigé formateur — cas 3 (8 révélations)",fichier:"corrige_cas3_conso3.html"}]},
+    {c:"S1",t:"Test transverse",d:"30 min",res:[
+      {id:"j3-test",nom:"Test de réactivation transverse (15 questions)",pour:"stagiaire",dossier:"conso3-test-reactivation"}]},
+    {c:"S2",t:"La grille de lecture unique en 4 questions",d:"30 min",res:[
+      {id:"j3-tri",nom:"Exercice — trier les demandes clients",pour:"stagiaire",dossier:"conso3-tri-demandes"}]},
+    {c:"S3",t:"Les frontières entre domaines",d:"30 min",res:[
+      {id:"j3-front",nom:"Exercice — les 5 frontières",pour:"stagiaire",dossier:"conso3-frontieres"}]},
+    {c:"S4",t:"Cas 1 — Karine, arrêt de travail et épargne",d:"60 min",res:[
+      {id:"j3-c1",nom:"Corrigé formateur — cas 1",pour:"formateur",dossier:"Cas1_Karine_formateur"}]},
+    {c:"S5",t:"Cas 2 — Fabien, invalidité, ALD et retraite",d:"75 min",res:[
+      {id:"j3-c2",nom:"Corrigé formateur — cas 2",pour:"formateur",dossier:"Cas2_Fabien_formateur"}]},
+    {c:"S6",t:"Cas 3 — Gérard, ce qu'il n'a pas dit",d:"105 min",res:[
+      {id:"j3-c3",nom:"Corrigé formateur — cas 3 (8 révélations)",pour:"formateur",dossier:"Cas3_Gerard_formateur"}]},
     {c:"S7",t:"Formulation client",d:"20 min"},
-    {c:"S8",t:"Synthèse et clôture du parcours",d:"25 min"}
-  ],
-  outils:[{nom:"Calculateur transverse (4 volets)",fichier:"Calculateur_Conso3.html"}]
+    {c:"S8",t:"Synthèse et clôture du parcours",d:"25 min"},
+    {c:"🧮",t:"Calculateur transverse (4 volets)",d:"transverse",res:[
+      {id:"j3-calc",nom:"Calculateur Conso 3/3",pour:"formateur",dossier:"Calculateur_Conso3"}]}
+  ]
 }
 ];
 
 /* ▲▲▲  fin de la configuration  ▲▲▲ */
 
-/* ---------- Stockage local (tolérant : ignoré si indisponible) ---------- */
-const CLE="tmk_portail_conso";
+const CLE="tmk_portail_conso_v2";
 function lire(){try{return JSON.parse(localStorage.getItem(CLE))||{}}catch(e){return{}}}
 function ecrire(o){try{localStorage.setItem(CLE,JSON.stringify(o))}catch(e){}}
 let ETAT=lire();
 if(!ETAT.base) ETAT.base=BASE_PAR_DEFAUT;
 if(!ETAT.dossiers) ETAT.dossiers={};
-if(!ETAT.fichiers) ETAT.fichiers={};
 
-/* ---------- Utilitaires ---------- */
 const $=s=>document.querySelector(s);
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");
-  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2200);}
-
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2300);}
 function copier(txt,cb){
   const ok=()=>{toast("Copié dans le presse-papiers");if(cb)cb();};
   if(navigator.clipboard&&window.isSecureContext){
@@ -340,22 +283,28 @@ function copier(txt,cb){
   } else fallback(txt,ok);
 }
 function fallback(txt,ok){
-  const ta=document.createElement("textarea");ta.value=txt;
-  ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);
-  ta.select();try{document.execCommand("copy");ok();}catch(e){toast("Copie impossible — sélectionnez le lien à la main");}
+  const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");ok();}catch(e){toast("Copie impossible — sélectionnez le lien à la main");}
   document.body.removeChild(ta);
 }
 
+function toutes(){
+  const out=[];
+  JOURS.forEach(j=>j.seqs.forEach(s=>(s.res||[]).forEach(r=>out.push({j,s,r}))));
+  return out;
+}
 function base(){let b=(ETAT.base||"").trim();if(b&&!b.endsWith("/"))b+="/";return b;}
-function lienDe(item){
-  const d=(ETAT.dossiers[item.id]!==undefined?ETAT.dossiers[item.id]:item.dossier||"").trim();
-  if(/^https?:\/\//i.test(d)) return d;
+function dossierDe(r){return ETAT.dossiers[r.id]!==undefined?ETAT.dossiers[r.id]:(r.dossier||"");}
+function modifie(r){return ETAT.dossiers[r.id]!==undefined&&ETAT.dossiers[r.id]!==(r.dossier||"");}
+function lienDe(r){
+  const d=dossierDe(r).trim();
+  if(!d) return "";
+  if(/^https?:\/\//i.test(d)) return d.replace(/\/?$/,"/");
   if(!base()) return "";
   return base()+d.replace(/^\/+/,"").replace(/\/?$/,"/");
 }
-function fichierDe(f){return ETAT.fichiers[f]||f;}
 
-/* ---------- Rendu ---------- */
 let courant=0;
 
 function rendreTabs(){
@@ -364,36 +313,25 @@ function rendreTabs(){
     const b=document.createElement("button");
     b.className="tab";b.setAttribute("role","tab");
     b.setAttribute("aria-selected",i===courant?"true":"false");
-    const nbLiens=j.seqs.reduce((n,s)=>n+((s.stag||[]).length),0);
+    const ns=j.seqs.reduce((n,s)=>n+(s.res||[]).filter(r=>r.pour==="stagiaire").length,0);
+    const nf=j.seqs.reduce((n,s)=>n+(s.res||[]).filter(r=>r.pour==="formateur").length,0);
     b.innerHTML=`<div class="num">Journée ${j.n} · 7 h</div>
       <div class="nom">${j.nom}</div>
-      <div class="meta">${j.sous} — ${nbLiens} lien${nbLiens>1?"s":""} stagiaire</div>`;
+      <div class="meta">${j.sous} — ${ns} liens stagiaires · ${nf} pages formateur</div>`;
     b.onclick=()=>{courant=i;rendreTabs();rendreJour();window.scrollTo({top:0,behavior:"smooth"});};
     c.appendChild(b);
   });
 }
 
-function ligneFormateur(f){
-  const nom=fichierDe(f.fichier);
-  const marque=ETAT.fichiers[f.fichier]?'<span class="badge ok">associé</span>':'';
-  return `<div class="ligne">
-    <div>
-      <div class="nom">${f.nom} ${marque}</div>
-      <div class="fichier">${nom}</div>
-    </div>
-    <a class="mini" href="${nom}" target="_blank" rel="noopener">Ouvrir ▸</a>
-  </div>`;
-}
-
-function ligneStagiaire(s){
-  const url=lienDe(s);
-  const nom=fichierDe(s.fichier);
-  return `<div class="ligne stag">
-    <div class="nom">${s.nom}</div>
-    <a class="mini" href="${nom}" target="_blank" rel="noopener" title="Aperçu du fichier local">Aperçu</a>
+function ligne(r){
+  const url=lienDe(r),stag=r.pour==="stagiaire";
+  const conf=(!r.ok&&!modifie(r))?'<span class="aconf">à confirmer</span>':'';
+  return `<div class="ligne${stag?" stag":""}" data-id="${r.id}">
+    <div class="nom">${r.nom} ${conf}</div>
+    ${url?`<a class="mini" href="${url}" target="_blank" rel="noopener">Ouvrir ▸</a>`:""}
     <button class="mini" data-copy="${url}" ${url?"":"disabled"}>Copier le lien</button>
-    ${url?`<a class="mini" href="${url}" target="_blank" rel="noopener">Tester ▸</a>`:""}
-    <div class="url">${url||"— adresse non renseignée (bouton « Adresses des liens ») —"}</div>
+    <button class="mini" data-edit="${r.id}" title="Modifier l'adresse">✏️ Modifier</button>
+    <div class="url${url?"":" vide"}">${url||"— adresse non renseignée —"}</div>
   </div>`;
 }
 
@@ -401,83 +339,79 @@ function rendreJour(){
   const j=JOURS[courant];
   $("#barTitre").textContent=`Journée ${j.n} — ${j.nom}`;
   let h=`<div class="filrouge"><b>Fil rouge de la journée :</b> ${j.filrouge}</div>`;
-
   j.seqs.forEach(s=>{
-    const form=s.form||[],stag=s.stag||[];
-    const vide=form.length===0&&stag.length===0;
-    h+=`<div class="seq${vide?" vide":""}">
-      <div class="seq-head">
-        <span class="chip">${s.c}</span>
-        <span class="seq-titre">${s.t}</span>
-        <span class="duree">${s.d}</span>
-      </div>`;
+    const res=s.res||[],vide=res.length===0;
+    h+=`<div class="seq${vide?" vide":""}"><div class="seq-head">
+      <span class="chip">${s.c}</span><span class="seq-titre">${s.t}</span><span class="duree">${s.d}</span></div>`;
     if(!vide){
       h+=`<div class="zones">`;
-      if(form.length){
-        h+=`<div class="zone"><div class="zone-t"><span class="pastille"></span>Pour le formateur</div>`;
-        form.forEach(f=>h+=ligneFormateur(f));
-        h+=`</div>`;
-      }
-      if(stag.length){
-        h+=`<div class="zone stag"><div class="zone-t"><span class="pastille"></span>À coller dans le Teams des stagiaires</div>`;
-        stag.forEach(s2=>h+=ligneStagiaire(s2));
-        h+=`</div>`;
-      }
+      const f=res.filter(r=>r.pour==="formateur"),st=res.filter(r=>r.pour==="stagiaire");
+      if(f.length){h+=`<div class="zone"><div class="zone-t"><span class="pastille"></span>Pour le formateur</div>`;
+        f.forEach(r=>h+=ligne(r));h+=`</div>`;}
+      if(st.length){h+=`<div class="zone stag"><div class="zone-t"><span class="pastille"></span>À coller dans le Teams des stagiaires</div>`;
+        st.forEach(r=>h+=ligne(r));h+=`</div>`;}
       h+=`</div>`;
     }
     h+=`</div>`;
   });
-
-  if(j.outils&&j.outils.length){
-    h+=`<div class="seq"><div class="seq-head">
-        <span class="chip">🧮</span>
-        <span class="seq-titre">Outil transverse — à garder ouvert toute la journée</span>
-        <span class="duree">formateur</span></div>
-      <div class="zones"><div class="zone">`;
-    j.outils.forEach(o=>h+=ligneFormateur(o));
-    h+=`</div></div></div>`;
-  }
-
   $("#contenu").innerHTML=h;
+  brancher();
+}
+
+function brancher(){
   $("#contenu").querySelectorAll("[data-copy]").forEach(b=>{
     b.onclick=()=>copier(b.dataset.copy,()=>{
       b.classList.add("copie");b.textContent="Copié ✓";
-      setTimeout(()=>{b.classList.remove("copie");b.textContent="Copier le lien";},1800);
-    });
+      setTimeout(()=>{b.classList.remove("copie");b.textContent="Copier le lien";},1800);});
   });
-  rendreAlerte();
+  $("#contenu").querySelectorAll("[data-edit]").forEach(b=>{
+    b.onclick=()=>ouvrirEdition(b.dataset.edit);
+  });
 }
 
-function rendreAlerte(){
-  const manque=JOURS.some(j=>j.seqs.some(s=>(s.stag||[]).some(x=>!lienDe(x))));
-  $("#alerte").innerHTML=manque
-    ? `<div class="alerte">⚠️ <div><b>Adresse de base non renseignée.</b> Cliquez sur « Adresses des liens » pour indiquer où sont publiés vos exercices : tous les liens se construiront seuls.</div></div>`
-    : "";
+function ouvrirEdition(id){
+  const cible=toutes().find(o=>o.r.id===id);if(!cible)return;
+  const ligneEl=$(`#contenu .ligne[data-id="${id}"]`);
+  if(ligneEl.querySelector(".edit"))return;
+  const urlEl=ligneEl.querySelector(".url");
+  const box=document.createElement("div");box.className="edit";
+  box.innerHTML=`<input type="text" value="${dossierDe(cible.r).replace(/"/g,"&quot;")}"
+      placeholder="Cas1_Nadia_formateur ou https://…">
+    <button class="mini" data-ok>Valider</button>
+    <button class="mini" data-annul>Annuler</button>
+    <div class="aide">Nom du dossier publié, ajouté après <b>${base()||"(base non renseignée)"}</b> — ou adresse complète commençant par http.</div>`;
+  urlEl.style.display="none";ligneEl.appendChild(box);
+  const inp=box.querySelector("input");inp.focus();inp.select();
+  const valider=()=>{ETAT.dossiers[id]=inp.value.trim();ecrire(ETAT);rendreJour();toast("Adresse mise à jour");};
+  box.querySelector("[data-ok]").onclick=valider;
+  box.querySelector("[data-annul]").onclick=()=>{box.remove();urlEl.style.display="";};
+  inp.onkeydown=e=>{if(e.key==="Enter")valider();if(e.key==="Escape"){box.remove();urlEl.style.display="";}};
 }
 
-/* ---------- Copier tous les liens du jour ---------- */
 $("#copyAll").onclick=()=>{
-  const j=JOURS[courant];
-  const lignes=[];
-  j.seqs.forEach(s=>(s.stag||[]).forEach(x=>{
-    const u=lienDe(x);if(u)lignes.push(`${s.c} — ${x.nom}\n${u}`);
-  }));
+  const j=JOURS[courant],lignes=[];
+  j.seqs.forEach(s=>(s.res||[]).filter(r=>r.pour==="stagiaire").forEach(r=>{
+    const u=lienDe(r);if(u)lignes.push(`${s.c} — ${r.nom}\n${u}`);}));
   if(!lignes.length){toast("Aucun lien disponible : renseignez d'abord les adresses");return;}
-  const txt=`Conso des acquis — Journée ${j.n} : ${j.nom}\n\n${lignes.join("\n\n")}`;
-  copier(txt);
+  copier(`Conso des acquis — Journée ${j.n} : ${j.nom}\n\n${lignes.join("\n\n")}`);
 };
 
-/* ---------- Réglages ---------- */
+/* ---------- Panneau « toutes les adresses » ---------- */
 function ouvrirReglages(){
   $("#base").value=ETAT.base||"";
   const tb=$("#tbody");tb.innerHTML="";
-  JOURS.forEach(j=>j.seqs.forEach(s=>(s.stag||[]).forEach(x=>{
-    const tr=document.createElement("tr");
-    const val=ETAT.dossiers[x.id]!==undefined?ETAT.dossiers[x.id]:(x.dossier||"");
-    tr.innerHTML=`<td class="n">${x.nom}</td><td class="j">J${j.n}</td>
-      <td><input type="text" data-id="${x.id}" value="${val.replace(/"/g,"&quot;")}"></td>`;
-    tb.appendChild(tr);
-  })));
+  JOURS.forEach(j=>{
+    const sep=document.createElement("tr");sep.className="jour-sep";
+    sep.innerHTML=`<td colspan="3">Journée ${j.n} — ${j.nom}</td>`;tb.appendChild(sep);
+    j.seqs.forEach(s=>(s.res||[]).forEach(r=>{
+      const tr=document.createElement("tr");
+      tr.innerHTML=`<td class="n">${s.c} · ${r.nom}</td>
+        <td class="p"><span class="${r.pour==="stagiaire"?"tagS":"tagF"}">${r.pour==="stagiaire"?"stagiaire":"formateur"}</span></td>
+        <td><input type="text" data-id="${r.id}" value="${dossierDe(r).replace(/"/g,"&quot;")}"></td>`;
+      tb.appendChild(tr);
+    }));
+  });
+  $("#io").value="";
   $("#overlay").classList.add("on");
 }
 $("#openSettings").onclick=ouvrirReglages;
@@ -488,41 +422,24 @@ $("#saveSettings").onclick=()=>{
   $("#tbody").querySelectorAll("input[data-id]").forEach(i=>ETAT.dossiers[i.dataset.id]=i.value.trim());
   ecrire(ETAT);$("#overlay").classList.remove("on");rendreJour();toast("Adresses enregistrées");
 };
-
-/* ---------- Association des fichiers réels du dossier ---------- */
-function jetons(s){return (s||"").toLowerCase().replace(/\.html?$/,"").split(/[^a-z0-9]+/).filter(t=>t.length>2);}
-function score(a,b){
-  const A=jetons(a),B=jetons(b);if(!A.length||!B.length)return 0;
-  const inter=A.filter(t=>B.includes(t)).length;
-  return (2*inter)/(A.length+B.length);
-}
-$("#scanBtn").onclick=()=>$("#scanInput").click();
-$("#scanInput").onchange=e=>{
-  const html=[...e.target.files].filter(f=>/\.html?$/i.test(f.name))
-    .map(f=>({nom:f.name,chemin:(f.webkitRelativePath||f.name).split("/").slice(1).join("/")||f.name}))
-    .filter(f=>!/^index/i.test(f.nom));
-  if(!html.length){toast("Aucun fichier HTML trouvé dans ce dossier");return;}
-  const attendus=[];
-  JOURS.forEach(j=>{
-    j.seqs.forEach(s=>{(s.form||[]).forEach(f=>attendus.push(f.fichier));(s.stag||[]).forEach(f=>attendus.push(f.fichier));});
-    (j.outils||[]).forEach(f=>attendus.push(f.fichier));
-  });
-  let exact=0,proche=0;
-  attendus.forEach(att=>{
-    const eq=html.find(f=>f.nom.toLowerCase()===att.toLowerCase());
-    if(eq){ETAT.fichiers[att]=eq.chemin;exact++;return;}
-    let best=null,bs=0;
-    html.forEach(f=>{const sc=score(att,f.nom);if(sc>bs){bs=sc;best=f;}});
-    if(best&&bs>=0.55){ETAT.fichiers[att]=best.chemin;proche++;}
-  });
-  ecrire(ETAT);rendreJour();
-  toast(`${exact} fichier(s) reconnu(s) à l'identique, ${proche} rapproché(s) par similitude`);
-  e.target.value="";
+$("#btnExport").onclick=()=>{
+  const o={base:$("#base").value.trim(),dossiers:{}};
+  $("#tbody").querySelectorAll("input[data-id]").forEach(i=>o.dossiers[i.dataset.id]=i.value.trim());
+  $("#io").value=JSON.stringify(o,null,1);
+  toast("Adresses affichées : copiez la zone pour les transférer");
+};
+$("#btnImport").onclick=()=>{
+  try{
+    const o=JSON.parse($("#io").value);
+    if(o.base!==undefined)$("#base").value=o.base;
+    if(o.dossiers)$("#tbody").querySelectorAll("input[data-id]").forEach(i=>{
+      if(o.dossiers[i.dataset.id]!==undefined)i.value=o.dossiers[i.dataset.id];});
+    toast("Zone chargée — pensez à enregistrer");
+  }catch(e){toast("Contenu illisible : collez le texte obtenu par « Remplir avec mes adresses »");}
 };
 
-/* ---------- Raccourcis clavier ---------- */
 document.addEventListener("keydown",e=>{
-  if(e.target.tagName==="INPUT")return;
+  if(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA")return;
   if(["1","2","3"].includes(e.key)){courant=+e.key-1;rendreTabs();rendreJour();}
   if(e.key==="Escape")$("#overlay").classList.remove("on");
 });
